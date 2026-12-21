@@ -15,10 +15,18 @@ https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv6_1/index.m3u
 https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv7_1_td.m3u8
 #EXTINF:-1 tvg-id="545940" tvg-name="CCTV-8 电视剧" group-title="央视",CCTV-8 电视剧
 https://ldocctvwbcdtxy.liveplay.myqcloud.com/ldocctvwbcd/cdrmldcctv8_1_hd.m3u8
+#EXTINF:-1 tvg-id="545942" tvg-name="CCTV-10 科教" group-title="央视",CCTV-10 科教
+https://play.kankanlive.com/live/1698423445959919.m3u8
+#EXTINF:-1 tvg-id="545944" tvg-name="CCTV-12 社会与法" group-title="央视",CCTV-12 社会与法
+https://play.kankanlive.com/live/1698423511884917.m3u8
 #EXTINF:-1 tvg-id="545945" tvg-name="CCTV-13 新闻" group-title="央视",CCTV-13 新闻
 https://ldncctvwbcdali.v.myalicdn.com/ldncctvwbcd/cdrmldcctv13_1/index.m3u8
 #EXTINF:-1 tvg-id="545946" tvg-name="CCTV-14 少儿" group-title="央视",CCTV-14 少儿
-https://event.pull.hebtv.com/jishi/cp2.m3u8
+https://play.kankanlive.com/live/1698423575756915.m3u8
+#EXTINF:-1 tvg-id="545947" tvg-name="CCTV-15 音乐" group-title="央视",CCTV-15 音乐
+https://play.kankanlive.com/live/1698423607826914.m3u8
+#EXTINF:-1 tvg-id="545949" tvg-name="CCTV-17农业农村" group-title="央视",CCTV-17 农业农村
+https://play.kankanlive.com/live/1698423272597921.m3u8
 #EXTINF:-1 tvg-id="545941" tvg-name="CCTV-9 纪录" group-title="央视",CCTV-9 纪录
 https://xykt-fix.github.io/Y77.m3u8
 #EXTINF:-1 group-title="央视",CCTV+ 1
@@ -410,7 +418,7 @@ https://hoytv-live-stream.hoy.tv/ch77/index-fhd.m3u8
 #EXTINF:-1 group-title="香港",HOY 78
 https://hoytv-live-stream.hoy.tv/ch78/master.m3u8
 #EXTINF:-1 tvg-id="368550" tvg-name="港台电视31" group-title="香港",RTHK 港台电视31
-https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
+https://cdn5.163189.xyz/live/rthk31/stream.m3u8
 #EXTINF:-1 tvg-id="368551" tvg-name="港台电视32" group-title="香港",RTHK 港台电视32
 https://rthktv32-live.akamaized.net/hls/live/2036819/RTHKTV32/master.m3u8
 #EXTINF:-1 tvg-id="574571" tvg-name="港台电视33" group-title="香港",RTHK 港台电视33
